@@ -1,4 +1,6 @@
-public class Hello {
+package com.odyssey;
+
+public class Main {
 
     public static int add(int a, int b) {
         return a + b;
