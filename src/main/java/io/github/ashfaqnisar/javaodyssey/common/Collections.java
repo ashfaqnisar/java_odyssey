@@ -1,4 +1,4 @@
-package com.odyssey;
+package io.github.ashfaqnisar.javaodyssey.common;
 
 import java.util.List;
 import java.util.ArrayList;

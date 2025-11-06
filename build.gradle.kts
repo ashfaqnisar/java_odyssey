@@ -1,4 +1,4 @@
-group = "com.odyssey"
+group = "io.github.ashfaqnisar.javaodyssey"
 version = "1.0.0"
 description = "java-odyssey"
 
@@ -18,12 +18,6 @@ dependencies {
 	developmentOnly("org.springframework.boot:spring-boot-devtools")
 	testImplementation("org.springframework.boot:spring-boot-starter-test")
 	testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-}
-
-java {
-    toolchain {
-        languageVersion = JavaLanguageVersion.of(25)
-    }
 }
 
 tasks.withType<Test> {

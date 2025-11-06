@@ -1,6 +1,9 @@
-package com.odyssey;
+package io.github.ashfaqnisar.javaodyssey;
 
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+import io.github.ashfaqnisar.javaodyssey.common.Collections;
+
 import org.springframework.boot.SpringApplication;
 
 @SpringBootApplication()
@@ -23,6 +26,5 @@ public class Main {
         System.out.println("\n");
 
         SpringApplication.run(Main.class, args);
-
     }
 }
