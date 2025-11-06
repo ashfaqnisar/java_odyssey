@@ -1,5 +1,9 @@
 package com.odyssey;
 
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.SpringApplication;
+
+@SpringBootApplication()
 public class Main {
 
     public static int add(int a, int b) {
@@ -17,5 +21,8 @@ public class Main {
         System.out.println("\n");
         Collections.queues();
         System.out.println("\n");
+
+        SpringApplication.run(Main.class, args);
+
     }
 }
